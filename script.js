@@ -3,7 +3,9 @@ const sun = document.getElementById("sun");
 const popup = document.getElementById("popup");
 const mercury = document.getElementById("mercury");
 const venus = document.getElementById("venus");
-
+const saturn = document.getElementById("saturn");
+const uranus = document.getElementById("uranus");
+const neptune = document.getElementById("neptune");
 
 for(let i = 0;i < 100;i++){
     const star = document.createElement("div");
@@ -43,12 +45,42 @@ const venusInfo = {
     age: "4.5 billion years",
     fact: "Venus is the hottest planet in the Solar System."
 };
+const saturnInfo = {
+    name: "Saturn",
+    type: "Gas Giant",
+    diameter: "116,460 km",
+    temperature: "-140°C (average)",
+    distance: "1.43 billion km from the Sun",
+    age: "4.5 billion years",
+    fact: "Saturn is famous for its spectacular ring system."
+};
+const uranusInfo = {
+    name: "Uranus",
+    type: "Ice Giant",
+    diameter: "50,724 km",
+    temperature: "-195°C (average)",
+    distance: "2.87 billion km from the Sun",
+    age: "4.5 billion years",
+    fact: "Uranus rotates on its side with an axial tilt of about 98 degrees."
+};
+const neptuneInfo = {
+    name: "Neptune",
+    type: "Ice Giant",
+    diameter: "49,244 km",
+    temperature: "-200°C (average)",
+    distance: "4.50 billion km from the Sun",
+    age: "4.5 billion years",
+    fact: "Neptune is the farthest planet from the Sun in our Solar System."
+};
 
 const planets = {
 
     sun: sunInfo,
     mercury: mercuryInfo,
-    venus: venusInfo
+    venus: venusInfo,
+    saturn: saturnInfo,
+    uranus: uranusInfo,
+    neptune: neptuneInfo
 }
 
 function showPlanetInfo(planet){
@@ -62,7 +94,7 @@ function showPlanetInfo(planet){
 
         <p><strong>Surface Temperature:</strong> ${planet.temperature}</p>
 
-        <p><strong>Distance from Earth:</strong> ${planet.distance}</p>
+        <p><strong>Distance from Sun:</strong> ${planet.distance}</p>
 
         <p><strong>Age:</strong> ${planet.age}</p>
 
@@ -96,4 +128,21 @@ venus.addEventListener("click",function (){
 
     showPlanetInfo(venusInfo);
    
+});
+saturn.addEventListener("click", function () {
+
+    showPlanetInfo(saturnInfo);
+
+});
+
+uranus.addEventListener("click", function () {
+
+    showPlanetInfo(uranusInfo);
+
+});
+
+neptune.addEventListener("click", function () {
+
+    showPlanetInfo(neptuneInfo);
+
 });

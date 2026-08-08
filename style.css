@@ -59,6 +59,41 @@ body {
 }
 
 
+#saturn {
+    width: 190px;
+    left: 40%;
+    top: 55%;
+    z-index: 5;
+}
+
+#saturn:hover {
+    transform: scale(1.08);
+}
+
+#uranus {
+    width: 140px;
+    left: 60%;
+    top: 70%;
+    z-index: 5;
+}
+
+#uranus:hover {
+    transform: scale(1.08);
+}
+
+
+
+#neptune {
+    width: 150px;
+    left: 80%;
+    top: 78%;
+    z-index: 5;
+}
+
+#neptune:hover {
+    transform: scale(1.08);
+}
+
 
 .popup{
     display: none;
@@ -81,6 +116,7 @@ body {
     line-height: 1.6;
     font-size: 16px;
     box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    z-index: 1000;
 }
 
 .popup button{
