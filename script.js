@@ -3,6 +3,9 @@ const sun = document.getElementById("sun");
 const popup = document.getElementById("popup");
 const mercury = document.getElementById("mercury");
 const venus = document.getElementById("venus");
+const earth = document.getElementById("earth");
+const mars = document.getElementById("mars");
+const jupiter = document.getElementById("jupiter");
 const saturn = document.getElementById("saturn");
 const uranus = document.getElementById("uranus");
 const neptune = document.getElementById("neptune");
@@ -45,6 +48,35 @@ const venusInfo = {
     age: "4.5 billion years",
     fact: "Venus is the hottest planet in the Solar System."
 };
+const earthInfo = {
+    name: "Earth",
+    type: "Terrestrial Planet",
+    diameter: "12,742 km",
+    temperature: "15°C (average)",
+    distance: "149.6 million km from the Sun",
+    age: "4.54 billion years",
+    fact: "Earth is the only known planet to support life and about 71% of its surface is covered by water."
+};
+
+const marsInfo = {
+    name: "Mars",
+    type: "Terrestrial Planet",
+    diameter: "6,779 km",
+    temperature: "-63°C (average)",
+    distance: "227.9 million km from the Sun",
+    age: "4.6 billion years",
+    fact: "Mars is known as the Red Planet because iron minerals in its soil give it a reddish appearance."
+};
+
+const jupiterInfo = {
+    name: "Jupiter",
+    type: "Gas Giant",
+    diameter: "139,820 km",
+    temperature: "-110°C (cloud tops)",
+    distance: "778.5 million km from the Sun",
+    age: "4.6 billion years",
+    fact: "Jupiter is the largest planet in our Solar System and is famous for its Great Red Spot."
+};
 const saturnInfo = {
     name: "Saturn",
     type: "Gas Giant",
@@ -78,6 +110,9 @@ const planets = {
     sun: sunInfo,
     mercury: mercuryInfo,
     venus: venusInfo,
+    earth: earthInfo,
+    mars: marsInfo,
+    jupiter: jupiterInfo,
     saturn: saturnInfo,
     uranus: uranusInfo,
     neptune: neptuneInfo
@@ -128,6 +163,25 @@ venus.addEventListener("click",function (){
 
     showPlanetInfo(venusInfo);
    
+});
+earth.addEventListener("click", function () {
+
+    showPlanetInfo(earthInfo);
+
+});
+
+
+mars.addEventListener("click", function () {
+
+    showPlanetInfo(marsInfo);
+
+});
+
+
+jupiter.addEventListener("click", function () {
+
+    showPlanetInfo(jupiterInfo);
+
 });
 saturn.addEventListener("click", function () {
 
