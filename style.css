@@ -33,15 +33,112 @@ body {
 }
 
 #sun{
-    width: 300px;
-    left: 10px;
-    top: 20px;
-    filter: drop-shadow(0 0 30px orange);
+    width: 1000px;
+    left: -500px;
+    top: -30px;
+    filter: drop-shadow(0 0 40px orange);
 }
-
 #sun:hover{
     transform: scale(1.1);
 }
+#mercury{
+    width: 85px;
+    left: 14%;
+    top: 24%;
+}
+#mercury:hover{
+    transform: scale(1.1);
+}
+#venus{
+    width: 105px;
+    left: 22%;
+    top: 34%;
+}
+#venus:hover{
+    transform: scale(1.1);
+}
+/* =========================
+   EARTH
+========================= */
+
+#earth {
+    width: 80px;
+    left: 28%;
+    top: 42%;
+
+    filter: drop-shadow(0 0 15px rgba(70, 150, 255, 0.8));
+}
+
+
+/* =========================
+   MARS
+========================= */
+
+#mars {
+    width: 65px;
+    left: 42%;
+    top: 50%;
+
+    filter: drop-shadow(0 0 15px rgba(255, 100, 60, 0.7));
+}
+
+
+/* =========================
+   JUPITER
+========================= */
+
+#jupiter {
+    width: 130px;
+    left: 57%;
+    top: 40%;
+
+    filter: drop-shadow(0 0 20px rgba(220, 210, 190, 0.6));
+}
+
+
+/* Planet hover */
+
+#earth:hover,
+#mars:hover,
+#jupiter:hover {
+    transform: scale(1.1);
+}
+
+#saturn {
+    width: 140px;
+    left: 65%;
+    top: 64%;
+    z-index: 5;
+}
+
+#saturn:hover {
+    transform: scale(1.08);
+}
+
+#uranus {
+    width: 100px;
+    left: 78%;
+    top: 76%;
+    z-index: 5;
+}
+
+#uranus:hover {
+    transform: scale(1.08);
+}
+
+
+
+#neptune {
+    width: 85px;
+    left: 88%;
+    top: 86%;
+    z-index: 5;
+}
+
+#neptune:hover {
+    transform: scale(1.08);
+}
+
 
 .popup{
     display: none;
@@ -64,6 +161,7 @@ body {
     line-height: 1.6;
     font-size: 16px;
     box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    z-index: 1000;
 }
 
 .popup button{
