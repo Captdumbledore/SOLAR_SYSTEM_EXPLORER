@@ -46,6 +46,9 @@ SOLAR_SYSTEM_EXPLORER/
 │       ├── sun.png
 │       ├── mercury.png
 │       ├── venus.png
+│       ├── earth.png
+│       ├── mars.png
+│       ├── jupiter.png
 │       ├── saturn.png
 │       ├── uranus.png
 │       └── neptune.png
